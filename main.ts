@@ -8,7 +8,7 @@ import { join } from "node:path";
 // the database locked everyone out by rotating its own credentials
 // at 3 a.m. and telling nobody — countable time, no explained joke.
 const ENTRY =
-  "Database Forgot Password (it rotated its own credentials at 3 a.m. and told nobody)";
+  "Database Forgot Password (it rotated its own credentials at 3 a.m. and told no one)";
 
 const MAX_CHARS = 140;
 const MIN_CHARS = 1;
